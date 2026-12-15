@@ -4,7 +4,7 @@ Whisper Triton 基于 [OpenAI Whisper](https://github.com/openai/whisper)，目�
 
 本仓库当前跟踪的上游基线为 `v20250625`。OpenAI 原始 README 保存在 [README_UPSTREAM.md](README_UPSTREAM.md)，许可证见 [LICENSE](LICENSE)。
 
-## 移植团队
+## 移植验证团队
 
 本仓库的多平台适配与移植工作由**科大讯飞音频国产化项目组**完成，包括 Triton kernel 的统一改写、跨平台设备探测机制，以及上述各平台的编译与功能验证。上游模型与原始代码的著作权归 OpenAI 及其贡献者所有。
 
@@ -237,6 +237,6 @@ python scripts/run_platform_tests.py --platform <platform-key>
 - 上游项目：[openai/whisper](https://github.com/openai/whisper)
 - 上游说明：[README_UPSTREAM.md](README_UPSTREAM.md)
 - 许可证：[MIT License](LICENSE)
-- 移植与维护：科大讯飞音频项目组（iFLYTEK Audio Project Team）
+- 移植与验证：科大讯飞音频项目组（iFLYTEK Audio Project Team）
 
 本项目未修改 Whisper 模型权重的许可证或格式。使用模型前请同时阅读上游模型卡和使用限制。
